@@ -1,0 +1,7 @@
+streamlit
+pdfplumber
+pytesseract
+pillow
+transformers
+torch
+pip install streamlit-lottie
