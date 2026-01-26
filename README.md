@@ -1,57 +1,144 @@
-⚖️ Legal Risk Intelligence System
+# ⚖️ Legal Risk Intelligence System
 
-An AI-powered legal document analysis platform that reads, understands, explains, and narrates legal documents in plain English and Indian regional languages, while identifying explicit and potential legal risks.
+A **privacy-first, rule-driven legal intelligence platform** that reads, understands, explains, and narrates legal documents in **plain English and Indian regional languages**, while identifying **explicit and potential legal risks**.
 
-🚀 What This Project Does
+This is **not a chatbot**.  
+It is a **deterministic, explainable legal analysis system** designed for trust, transparency, and legal reliability.
 
-This system helps users understand complex legal documents without needing legal expertise.
+---
 
-It can:
+## 🚀 What This Project Does
 
-Analyze contracts, court orders, FIRs, insurance policies, and agreements
+This system helps users understand complex legal documents **without legal expertise**, while ensuring **data privacy and explainability**.
 
-Split documents into meaningful clauses
+### Key Capabilities
 
-Explain each clause in simple language
+- Analyze legal documents such as:
+  - Contracts
+  - Court orders
+  - FIRs
+  - Rental & lease agreements
+  - Insurance policies
+- Automatically split documents into meaningful legal clauses  
+- Classify clauses into legal categories  
+- Detect **explicit risks** and **potential future red flags**  
+- Explain each clause in **simple plain English**  
+- Translate explanations into **Indian regional languages**  
+- Provide **audio narration** for clauses and summaries  
+- Generate a **professional legal risk summary PDF**
 
-Detect legal risks and potential red flags
+---
 
-Translate explanations into Indian regional languages
+## 🔐 Privacy-First & Offline-First Design
 
-Read aloud each clause and the final summary
+### 🔒 Privacy by Design
 
-Generate a professional legal risk summary PDF
+- ❌ No cloud storage  
+- ❌ No third-party API dependency for document storage  
+- ❌ No document retention  
+- ✅ Fully **local / on-premise processing**
+- ✅ User documents never leave the system
 
-🧠 Why This Is Different from ChatGPT
-Feature	ChatGPT	This System
-Legal clause detection	❌ Manual	✅ Automatic
-Clause categorization	❌ No	✅ Yes
-Risk classification	❌ General	✅ Rule + semantic based
-Potential risk detection	❌ No	✅ Yes
-Explainable output	⚠️ Limited	✅ Fully explainable
-Local language audio	❌ No	✅ Yes
-Legal-grade PDF output	❌ No	✅ Yes
-Court / FIR awareness	❌ No	✅ Yes
+> This makes the system suitable for **legal, judicial, government, and sensitive environments**.
 
-This is a purpose-built legal intelligence system — not a generic chatbot.
+---
 
-📂 Supported Document Types
+## 🧠 Is This Just AI? — No.
 
-The system adapts its risk logic based on document type:
+This project is **not a generic AI chatbot**.
 
-📄 Rental & Lease Agreements
+### 🔹 System Type
 
-🏠 Land Sale & Property Agreements
+- **Rule-Based Legal Intelligence System**
+- Augmented with **controlled LLM usage**
+- Designed to be:
+  - Deterministic
+  - Transparent
+  - Explainable
+  - Auditable
 
-🏛️ Court Orders & Judgments
+---
 
-🚔 First Information Reports (FIRs)
+## 🧩 Rule-Based AI vs LLM Usage
 
-🛡️ Insurance Policies
+### 🧱 Rule-Based Components (Core Logic)
 
-📑 Employment & Service Contracts
+These components are **fully deterministic**:
 
-🔄 How the System Works (Workflow)
+- Document type detection  
+- Clause segmentation  
+- Clause categorization  
+- Explicit risk detection  
+- Risk severity scoring  
+- Legal rule enforcement  
+- Document-specific logic (FIR, Contract, Court Order)
+
+📌 These rules are:
+- Human-defined  
+- Auditable  
+- Repeatable  
+- Explainable  
+
+---
+
+### 🤖 Controlled Use of LLMs (Semantic Support Only)
+
+LLMs are used **only where semantic understanding is required**, not for decision-making.
+
+| Task | Rule-Based | LLM |
+|---|---|---|
+| Clause splitting | ✅ | ❌ |
+| Clause categorization | ✅ | ❌ |
+| Risk rule evaluation | ✅ | ❌ |
+| Risk scoring | ✅ | ❌ |
+| Plain-English explanation | ❌ | ✅ |
+| Ambiguity & intent understanding | ❌ | ✅ |
+| Translation | ❌ | ✅ |
+
+> **LLMs do NOT decide risk** — they only help **interpret language meaning**.
+
+---
+
+## 🔍 Transparency & Explainability
+
+Every detected risk includes:
+
+- The **exact clause**
+- The **rule that triggered the risk**
+- A **plain-English explanation**
+- A **severity level with reasoning**
+
+Users always know:
+> **What is risky, why it is risky, and how serious it is**
+
+---
+
+## 🎯 Deterministic & Reliable Outputs
+
+- Same input → **same output every time**
+- No randomness in risk detection
+- Rule-validated LLM outputs
+- Suitable for:
+  - Legal review
+  - Audits
+  - Academic and judicial demos
+
+---
+
+## 📂 Supported Document Types
+
+- 📄 Rental & Lease Agreements  
+- 🏠 Property & Land Sale Agreements  
+- 🏛️ Court Orders & Judgments  
+- 🚔 First Information Reports (FIRs)  
+- 🛡️ Insurance Policies  
+- 📑 Employment & Service Contracts  
+
+---
+
+## 🔄 System Workflow
+
+
 Upload Document
       ↓
 Text Extraction (PDF/Image OCR)
@@ -74,164 +161,123 @@ Audio Narration
       ↓
 PDF Summary Generation
 
-🧩 Architecture Overview
-1️⃣ Ingestion
+---
 
-Extracts text from PDFs and images
+## 🧩 Architecture Overview
 
-Cleans formatting, noise, and OCR errors
+### 1️⃣ Ingestion Layer
+- PDF & image text extraction  
+- OCR noise removal and normalization  
 
-2️⃣ Processing Layer
+### 2️⃣ Processing Layer
+- Clause splitting  
+- Document classification  
+- Legal clause grouping  
 
-Splits documents into logical clauses
+### 3️⃣ Semantic Layer (LLM)
+- Understands clause intent  
+- Identifies ambiguity and unfair language  
+- Generates human-friendly explanations  
 
-Classifies document type
+### 4️⃣ Risk Engine
+- Rule-based risk detection  
+- Severity scoring  
+- Potential risk forecasting  
 
-Groups clauses (Payments, Liability, Termination, Legal Remedies, etc.)
+### 5️⃣ Explainability Layer
+- Reasoned outputs  
+- Legal term simplification  
+- Language translation  
 
-3️⃣ Semantic Layer (LLM)
+### 6️⃣ Audio Layer
+- Clause-wise narration  
+- Full document audio summary  
+- Indian regional language TTS  
 
-Understands meaning, not just keywords
+### 7️⃣ Export Layer
+- Professional legal risk summary PDF  
+- Audit-ready format  
 
-Detects unfair, risky, or one-sided language
+---
 
-Explains clauses in plain English
+## 🌍 Language & Accessibility Support
 
-4️⃣ Risk Engine
+### Supported Languages
 
-Explicit risks (clearly dangerous clauses)
+- English  
+- Hindi  
+- Telugu  
+- Tamil  
+- Malayalam  
+- Kannada  
+- Marathi  
 
-Potential risks (ambiguous or future-impact clauses)
+### Accessibility
 
-Severity-based scoring
+- Text + Audio explanations  
+- Senior-citizen friendly  
+- Rural accessibility focus  
+- Visually impaired support  
 
-5️⃣ Explainability Layer
+---
 
-Human-readable explanations
+## 📊 Risk Intelligence
 
-Legal term definitions
+### Risk Categories
 
-Local language translations
+- 🔴 **High Risk** – Immediate legal concern  
+- 🟡 **Medium Risk** – Needs attention  
+- 🟠 **Potential Risk** – May become risky later  
 
-6️⃣ Audio Layer
+### Additional Outputs
 
-Auto-generated narration per clause
+- Overall document risk score  
+- Clause-level risk reasoning  
 
-Overall document audio summary
+---
 
-Supports Indian regional languages
+## 🧪 Best Use Cases
 
-7️⃣ Export Layer
+- Legal awareness platforms  
+- Hackathons & academic projects  
+- Legal-tech demos  
+- Internal contract review  
+- Public legal literacy tools  
 
-Generates professional legal risk summary PDF
+---
 
-Suitable for legal review & reporting
+## 🧑‍💻 Tech Stack
 
-🌍 Language & Accessibility Support
+- Python  
+- Streamlit  
+- Rule-Based Risk Engine  
+- OCR (PDF & Image Processing)  
+- Large Language Models (Semantic Layer only)  
+- Text-to-Speech (TTS)
 
-English
+---
 
-Hindi
+## ⚠️ Disclaimer
 
-Telugu
+This system provides **legal information and risk insights**, not legal advice.  
+Users should consult a qualified legal professional before making decisions.
 
-Tamil
+---
 
-Malayalam
+## ⭐ Why This Project Matters
 
-Kannada
+- Makes law understandable to everyone  
+- Preserves user privacy  
+- Ensures explainability and trust  
+- Designed for multilingual India  
+- Moves beyond chatbots into **true legal intelligence**
 
-Marathi
+---
 
-Includes both text and audio narration, making it accessible for:
+## 📌 Future Enhancements
 
-Non-lawyers
-
-Senior citizens
-
-Rural users
-
-Visually impaired users
-
-🎧 Audio Features
-
-Clause-wise narration (automatic)
-
-Risk explanation spoken aloud
-
-Full document summary narration
-
-Local language speech synthesis
-
-No buttons required — audio appears automatically.
-
-📊 Risk Intelligence
-
-The system identifies:
-
-🔴 High Risk – Immediate legal concern
-
-🟡 Medium Risk – Needs attention
-
-🟠 Potential Risk – May become risky later
-
-Also computes:
-
-Overall Risk Score
-
-Clause-level risk reasoning
-
-🧪 Best Use Cases
-
-Legal awareness platforms
-
-Judicial & legal tech demos
-
-Hackathons & academic projects
-
-Law firms (internal review)
-
-Public legal literacy tools
-
-⚠️ Disclaimer
-
-This system provides legal information and risk insights, not legal advice.
-Users should consult a qualified legal professional for final decisions.
-
-🧑‍💻 Tech Stack
-
-Python
-
-Streamlit (UI)
-
-LLM / Semantic Analysis
-
-OCR (PDF & Image)
-
-Text-to-Speech (TTS)
-
-Modular Rule-Based Risk Engine
-
-⭐ Why This Project Matters
-
-Makes law understandable
-
-Bridges gap between legal text and common people
-
-Encourages legal awareness
-
-Supports multilingual India
-
-Goes beyond chatbots into true legal intelligence
-
-📌 Future Enhancements
-
-Continuous document narration
-
-Judge-mode reasoning output
-
-Comparative contract analysis
-
-Clause similarity detection
-
-Voice-based document upload
+- Continuous document narration  
+- Judge-mode reasoning output  
+- Comparative contract analysis  
+- Clause similarity detection  
+- Voice-based document upload  
