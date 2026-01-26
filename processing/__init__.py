@@ -5,3 +5,4 @@ from .risk_engine import detect_risks
 from .simplifier import simplify_clause
 from .legal_terms import explain_terms
 from .translator import translate_text
+from .processing import text_to_audio

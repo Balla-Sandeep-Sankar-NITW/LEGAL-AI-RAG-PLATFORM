@@ -4,7 +4,7 @@ def split_into_clauses(text):
     """
     Split legal text into clauses.
     """
-# 1. Standardize whitespace
+    # 1. Standardize whitespace
     text = re.sub(r'\s+', ' ', text).strip()
 
     # 2. The Updated Regex Pattern

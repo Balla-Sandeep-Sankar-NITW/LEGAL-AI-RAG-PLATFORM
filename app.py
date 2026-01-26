@@ -1,6 +1,7 @@
 import streamlit as st
 import time
 
+
 from ingestion import extract_text, clean_text
 from processing import (
     split_into_clauses,
@@ -9,7 +10,8 @@ from processing import (
     detect_risks,
     simplify_clause,
     explain_terms,
-    translate_text
+    translate_text,
+    text_to_audio
 )
 
 # ======================================
@@ -469,7 +471,7 @@ if uploaded_file:
     # ======================================
     st.markdown("## 📑 Clause-wise Analysis")
 
-    for i, clause in enumerate(clauses[:6]):
+    for i, clause in enumerate(clauses):
         st.markdown("<div class='glass'>", unsafe_allow_html=True)
 
         st.markdown(f"### Clause {i+1}")
@@ -481,10 +483,18 @@ if uploaded_file:
             st.markdown("**🧠 Plain-English Meaning**")
             st.write(plain_text)
 
+            english_audio = text_to_audio(plain_text, "English")
+            if english_audio:
+                st.audio(english_audio, format="audio/mp3")
+
             if language != "English":
                 translated = translate_text(plain_text, language)
                 st.markdown("**🌍 Local Language Explanation**")
                 st.success(translated)
+
+                local_audio = text_to_audio(translated, language)
+                if local_audio:
+                    st.audio(local_audio, format="audio/mp3")
 
         terms = explain_terms(clause)
         for t in terms:
